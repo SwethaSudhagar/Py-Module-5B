@@ -1,4 +1,4 @@
-## ISRAVEL Y (25018187)
+
 # 1. NumPy Program: Column-wise Sorting of a 2D Array
 
 ## 🎯 Aim
