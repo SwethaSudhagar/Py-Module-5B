@@ -17,26 +17,35 @@ To create and display a **DataFrame** using the **Pandas** library in Python fro
 ---
 
 ## 💻 Program
-```py
-import pandas as pd
-import numpy as np
+# Pandas Program - Create and Display a DataFrame with Custom Index Labels
+## import numpy as np
+## import pandas as pd
 
-exam_data = {
-    'name': ['Anastasia', 'Dima', 'Katherine', 'James', 'Emily'],
-    'score': [12.5, 9.0, 16.5, np.nan, 9.0],
-    'attempts': [1, 3, 2, 3, 2],
-    'qualify': ['yes', 'no', 'yes', 'no', 'no']
-}
+## exam_data = {
+##    "name": ["Anastasia", "Dima", "Katherine", "James", "Emily", "Michael", "Matthew", "Laura", "Kevin", "Jonas"],
+##    "score": [12.5, 9.0, 16.5, np.nan, 9.0, 20.0, 14.5, np.nan, 8.0, 19.0],
+##    "attempts": [1, 3, 2, 3, 2, 3, 1, 1, 2, 1],
+##    "qualify": ["yes", "no", "yes", "no", "no", "yes", "yes", "no", "no", "yes"],
+## }
+## labels = ["a", "b", "c", "d", "e", "f", "g", "h", "i", "j"]
 
-labels = ['a', 'b', 'c', 'd', 'e']
-
-df = pd.DataFrame(exam_data, index=labels)
-
-print(df)
-```
-
+## df = pd.DataFrame(exam_data, index=labels)
+## print("DataFrame with Custom Index Labels:")
+## print(df)
 ## Output
-<img width="675" height="492" alt="image" src="https://github.com/user-attachments/assets/8705a3c0-e16b-4540-8346-25037e088a7c" />
+## DataFrame with Custom Index Labels:
+##        name  score  attempts qualify
+## a  Anastasia   12.5         1     yes
+## b       Dima    9.0         3      no
+## c  Katherine   16.5         2     yes
+## d      James    NaN         3      no
+## e      Emily    9.0         2      no
+## f    Michael   20.0         3     yes
+## g    Matthew   14.5         1     yes
+## h      Laura    NaN         1      no
+## i      Kevin    8.0         2      no
+## j      Jonas   19.0         1     yes
+<img width="693" height="430" alt="image" src="https://github.com/user-attachments/assets/aece1d9f-f72c-4012-83bc-e53b4d7c6ba0" />
 
 ## Result
-Successfully created and displayed a **DataFrame** using the **Pandas** library in Python from a given dictionary, and apply specific index labels to the rows.
+Thus, the Pandas program to create and display a DataFrame with custom index labels was executed successfully.
